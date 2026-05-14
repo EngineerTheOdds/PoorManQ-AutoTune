@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Claude Code internals
+.claude/
+
+# Operational output
+*.log
+luxos_sweep_results.csv
+*_INVALID_*.csv
+*_SKIPPED*.csv
+*bad*.csv
